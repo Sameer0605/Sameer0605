@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋 I'm Sameer
 
-<!--
-**Sameer0605/Sameer0605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Full Stack Developer
+🚀 Interested in AI/ML and Backend Development
+📚 Solving DSA problems in Java
+🛠 Building real-world industrial projects
+🌱 Currently learning AWS
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* MySQL
+* HTML/CSS/JavaScript
+* Git & GitHub
+* AWS
+* Python (Basics)
+
+## Current Focus
+
+* Backend Development
+* AI/ML Projects
+* LeetCode Problem Solving
+* Cloud & AWS Services
+
+## Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/sameer-mandala/
+* GitHub: https://github.com/Sameer0605
