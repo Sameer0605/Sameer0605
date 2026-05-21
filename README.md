@@ -1,10 +1,10 @@
 # Hi 👋 I'm Sameer
-
-💻 Java Full Stack Developer
-🚀 Interested in AI/ML and Backend Development
-📚 Solving DSA problems in Java
-🛠 Building real-world industrial projects
-🌱 Currently learning AWS
+👨‍💻 About Me
+💻 I’m a passionate FULL stack developer 
+❤️ I love creating innovative and impactful web applications
+🚀 Always excited to explore and learn new tech like React⚛, JavaScript 
+🔭 Currently working on a new full-stack web app
+🌱 Learning how to build high-performance Progressive Web Apps 
 
 ## Tech Stack
 
@@ -13,7 +13,6 @@
 * HTML/CSS/JavaScript
 * Git & GitHub
 * AWS
-* Python (Basics)
 
 ## Current Focus
 
